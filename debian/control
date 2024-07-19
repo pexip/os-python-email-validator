@@ -1,0 +1,39 @@
+Source: python-email-validator
+Section: python
+Priority: optional
+Maintainer: Debian Python Team <team+python@tracker.debian.org>
+Uploaders: Sergio Durigan Junior <sergiodj@debian.org>
+Build-Depends: debhelper-compat (= 13),
+	       dh-sequence-python3,
+	       python3-setuptools,
+	       python3-all,
+	       python3-idna,
+	       python3-dnspython,
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+Homepage: https://github.com/JoshData/python-email-validator
+Vcs-Git: https://salsa.debian.org/python-team/packages/email-validator.git
+Vcs-Browser: https://salsa.debian.org/python-team/packages/email-validator
+
+Package: python3-email-validator
+Architecture: all
+Depends: ${python3:Depends}, ${misc:Depends}
+Description: Robust email address syntax and deliverability validation library (Python 3)
+ This library validates that a string is of the form x@y.com. This is
+ the sort of validation you would want for an email-based login form
+ on a website.
+ .
+ Key features:
+ .
+  - Good for validating email addresses used for logins/identity.
+ .
+  - Friendly error messages when validation fails (appropriate to show
+    to end users).
+ .
+  - (optionally) Checks deliverability: Does the domain name resolve?
+ .
+  - Supports internationalized domain names and (optionally)
+    internationalized local parts.
+ .
+  - Normalizes email addresses (super important for internationalized
+    addresses!).

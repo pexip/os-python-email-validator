@@ -1,0 +1,24 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: python-email-validator
+Upstream-Contact: Joshua Tauberer <jt@occams.info>
+Source: https://github.com/JoshData/python-email-validator
+
+Files: *
+Copyright: Joshua Tauberer <jt@occams.info>
+License: CC0-1.0
+
+Files: debian/*
+Copyright: Sergio Durigan Junior <sergiodj@debian.org>
+License: CC0-1.0
+
+License: CC0-1.0
+ To the extent possible under law, the author(s) have dedicated all
+ copyright and related and neighboring rights to this software to the
+ public domain worldwide. This software is distributed without any
+ warranty.
+ .
+ You should have received a copy of the CC0 Public Domain Dedication along with
+ this software. If not, see <http://creativecommons.org/publicdomain/zero/1.0/>.
+ .
+ On Debian systems, the complete text of the CC0 1.0 Universal license can be
+ found in ‘/usr/share/common-licenses/CC0-1.0’.
