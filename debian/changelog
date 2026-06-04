@@ -1,4 +1,4 @@
-python-email-validator (2.2.0-1+pexip24u1) pexip; urgency=medium
+python-email-validator (2.2.0-1+pexip25u1) pexip-trixie; urgency=medium
 
   * Prepare Pexip packaging
 
