@@ -1,3 +1,9 @@
+python-email-validator (2.2.0-1+pexip24u1) pexip; urgency=medium
+
+  * Prepare Pexip packaging
+
+ -- Mark Hymers <mark.hymers@pexip.com>  Thu, 04 Jun 2026 10:27:16 +0100
+
 python-email-validator (2.2.0-1) unstable; urgency=medium
 
   * Team Upload
